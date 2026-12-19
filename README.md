@@ -4,7 +4,7 @@
 
 *A Power BI analysis of 1,033,036 cleaned transactions from a UK online giftware retailer, 1 December 2009 to 9 December 2011. Completed as an individual project in the 3MTT mentorship programme (Deep_Tech/WESOnline).*
 
-![Cover page](images/cover.png)
+![Cover page](images/cover_page.png)
 
 ---
 
