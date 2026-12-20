@@ -81,7 +81,7 @@ if [Row Type] <> "Other" and Number.Abs([Line Value]) >= 50000 then "Yes" else "
 
 A star schema with `Transactions` as the fact table and three lookup tables.
 
-![Data model](images/data_model.png)
+![Data model](images/datamodel.png)
 
 - `Dim_Date[Date]` → `Transactions[Invoice Date Only]`
 - `Dim_Product[StockCode]` → `Transactions[StockCode]`
