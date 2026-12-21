@@ -152,7 +152,7 @@ RETURN DIVIDE ( CALCULATE ( [Total Refunds], T1 ), [Total Refunds] )
 4. **Refunds are spread across many products.** The top 10 make up only 14.99% of refund value. Refund rate tells a different story: among products with £5,000+ in sales, PANTRY CHOPPING BOARD has the highest rate (81.84%).
 5. **A few customers get a big share.** The top 10 customers make up 28.08% of refund value. The largest, customer 15749, accounts for £22,998.
 6. **Country rates are driven by single customers.** The highest rates are Spain 13.25%, Denmark 6.03% and France 5.68%. One customer makes up most of the refunds in each: customer 12454 in Spain (95.4%), 13902 in Denmark (89.7%) and 14277 in France (72.7%).
-7. **About £746K of "C" invoices are not customer refunds.** They are 1,190 fee and manual-entry rows. Counting them as refunds would more than double the refund total (£716,426 to £1,462,051).
+7. **About £746K of "C" invoices are not customer refunds.** They are 1,190 fee and manual-entry rows. Counting them as refunds would be more than double the refund total (£716,426 to £1,462,051).
 
 ---
 
@@ -160,9 +160,9 @@ RETURN DIVIDE ( CALCULATE ( [Total Refunds], T1 ), [Total Refunds] )
 
 In priority order.
 
-1. **Check very large orders.** Ask whether the two cancelled orders were mistakes or tests, and ask a manager to approve any order of £50,000 or more.
+1. **Check the very large orders.** Ask whether the two cancelled orders were mistakes or tests, and ask a manager to approve any order of £50,000 or more.
 2. **Find out why some products are refunded so often.** Check PANTRY CHOPPING BOARD, SMALL FAIRY CAKE FRIDGE MAGNETS and WHITE CHERRY LIGHTS for damage, unclear descriptions and weak packaging.
-3. **Talk to the customers who get the most refunds.** The top 10 get 28% of refund money. Ask why, and agree clear rules for returns.
+3. **Talk to the customers who get the most refunds.** The top 10 gets 28% of refund money. Ask why, and agree on clear rules for returns.
 4. **Check the biggest credit notes in Spain, Denmark and France.** Ask those customers why they cancelled.
 5. **Write down why every refund happens.** Add a reason and the original invoice number to every credit note, and mark fees separately.
 
